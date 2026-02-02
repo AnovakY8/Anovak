@@ -1,4 +1,3 @@
-# Anovak
 
-TEST
-<img width="128" height="86" alt="xp" src="https://github.com/user-attachments/assets/c6ce44dd-e20b-4c4a-9cdd-1b1e705b468f" />
+
+<img width="2136" height="1486" alt="bomba" src="https://github.com/user-attachments/assets/704c6d92-9005-4ec7-b188-9727e23b7bc8" />
